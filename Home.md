@@ -7,6 +7,7 @@ Skywalker是一个使用C++编写，基于[Leslie Lamport](https://en.wikipedia.
 Skywalker支持Linux，macOS 等类Unix平台，不支持Windows平台，以下是一些曾测试的平台/编译器组合：
 * Linux 4.4.0，GCC 5.4.0 
 * macOS 10.12，Clang 3.6.0
+
 ## 编译安装
 (1) LevelDB编译(https://github.com/google/leveldb/blob/master/README.md) 
 进入third_party/leveldb目录 
