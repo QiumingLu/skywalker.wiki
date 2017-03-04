@@ -1,1 +1,1 @@
-# Skywalker -- Paxos状态机
+# Skywalker -- 基于Paxos协议实现的多机状态拷贝类库
