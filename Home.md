@@ -18,6 +18,18 @@ Skywalker是一个使用C++编写，基于[Leslie Lamport](https://en.wikipedia.
 
 
 ## 特性
+* 基于Leslie Lamport的Paxos Made Simple来实现。
+* 一个Node节点实例可以同时运行多个Paxos Group。
+* Propose提议不阻塞用户线程，以异步架构实现，并且严格地按照用户提交顺序来进行提交，结果通过Callback的形式向用户返回提交结果。
+* 一次Propose提议的完成，每台机器的性能消耗可以做到只有一次网络RTT，一次磁盘写入。
+* 自动定时地发起学习操作，使得集群内的机器能够及时地保持状态对齐，可以正常地参与Paxos协议过程，降低集群停止正常工作的风险。
+* 内置Master选举功能。
+* 内置成员变更管理配置功能。
+* 基于Voyager来完成网络传输功能。
+* 基于LevelDB来完成日志存储功能。
+* 基于Protobuf来完成消息序列化功能。
+* 接口简单方便使用，基本的操作为Propose。
+
 ## 局限
 ## 性能
 ## 兼容性
