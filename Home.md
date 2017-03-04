@@ -4,6 +4,30 @@ Skywalker是一个使用C++编写，基于[Leslie Lamport](https://en.wikipedia.
 ## 局限
 ## 性能
 ## 兼容性
+Skywalker支持Linux，macOS 等类Unix平台，不支持Windows平台，以下是一些曾测试的平台/编译器组合：
+* Linux 4.4.0，GCC 5.4.0 
+* macOS 10.12，Clang 3.6.0
 ## 编译安装
+(1) LevelDB编译(https://github.com/google/leveldb/blob/master/README.md) 
+进入third_party/leveldb目录 
+执行 make 
+执行 sudo cp -rf out-shared/libleveldb.* /usr/local/lib/ 
+执行 sudo cp -rf include/leveldb /usr/local/include
+
+(2) Protobuf编译(https://github.com/google/protobuf/blob/master/src/README.md) 
+进入third_party/protobuf目录 
+执行 ./autogen.sh
+执行 ./configure 
+执行 make && sudo make install
+
+(3) Voyager编译(https://github.com/QiumingLu/voyager/blob/master/README.md) 
+进入third_party/voyager目录
+执行./build.sh。 
+进入./build/release目录，
+执行sudo make install
+
+(4) Skywalker编译 
+通过CMake编译安装，和Voyager相同。 
+通过Makefile编译安装，和LevelDB相同。
 ## 使用示例
 
