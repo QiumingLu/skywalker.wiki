@@ -1,1 +1,1 @@
-# Skywalker -- 基于Paxos协议实现的多机状态拷贝类库
+# Skywalker -- 用于分布式系统的C++ Paxos库
