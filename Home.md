@@ -9,7 +9,7 @@ Skywalker是一个使用C++编写，基于[Leslie Lamport](https://en.wikipedia.
 <br/>2. **util**：基础库模块，包括互斥量、条件变量、线程、字符串处理、时间处理等基础工具；
 <br/>3. **network**：网络传输模块，处理Skywalker的网络传输，在Voyager网络库的基础上搭建；
 <br/>4. **storage**：日志存储模块，处理Skywalker的日志存储，在LevelDB数据库的基础上搭建；
-<br/>5. **paxos**：Paxos协议实现模块，根据Leslie Lamport的Paxos Made Simple一文来实现的Paxos协议；
+<br/>5. **paxos**：Paxos协议实现模块，根据Leslie Lamport的Paxos Made Simple一文来实现；
 <br/>6. **machine**：状态机模块，完成Skywalker的内部状态机的状态转移功能；
 <br/>7. **proto**: Proto消息定义模块，定义Skywalker的消息协议，在Protobuf序列化库的基础上搭建；
 <br/>8. **examples**：Skywalker的使用示例，目前在Skywalker的基础上实现了一个分布式KV数据库；
