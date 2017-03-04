@@ -39,4 +39,4 @@ Skywalker支持Linux，macOS 等类Unix平台，不支持Windows平台，以下�
 
 <br />2、如果要在Skywalker的基础上搭建分布式服务，可以参考https://github.com/QiumingLu/skywalker/tree/master/examples/journey。
 <br />**Journey是一个在LevelDB，Protobuf，Voyager和Skywalker的基础上构建的分布式KV数据库。**
-<br /><br />**注意例子没有完整地处理各种异常情况**
+<br /><br />**注意上面的例子并没有完整地处理各种异常情况**
