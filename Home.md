@@ -37,7 +37,7 @@ Skywalker是一个使用C++编写，基于[Leslie Lamport](https://en.wikipedia.
 * 没有像Chubby、Zookeeper那样实现内建的client-server功能，但开发者可以像Journey示例那样，基于Voyager网络库进行开发。
 
 ## 性能
-* 暂无
+
 ## 兼容性
 Skywalker支持Linux，macOS 等类Unix平台，不支持Windows平台，以下是一些曾测试的平台/编译器组合：
 * Linux 4.4.0，GCC 5.4.0 
