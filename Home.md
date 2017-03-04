@@ -1,3 +1,3 @@
-# Skywalker -- 用于构建分布式系统的C++ Paxos库
+# Skywalker -- 用于构建分布式系统的Paxos库
 ## 简介
-Skywalker是一个基于Leslie Lamport的Paxos Make Simple实现的多机状态拷贝类库，主要用于构建分布式系统的确定状态机，实现一个具有高度容错能力的分布式系统。
+Skywalker是一个基于Leslie Lamport的Paxos Make Simple实现的有限状态机类库，主要用于构建分布式系统的确定状态机，从而实现一个具有高度容错能力的分布式系统。
