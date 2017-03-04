@@ -34,6 +34,7 @@ Skywalker是一个使用C++编写，基于[Leslie Lamport](https://en.wikipedia.
 * 目前还没有实现Checkpoint功能，对于状态落后较大的节点，学习成本较高。
 * 没有做特别的过载保护，可以会导致节点在高压的情况下不能自适应地运转。
 * 没有实现实时监控功能，需要开发者自行开发。
+* 没有像Chubby、Zookeeper那样实现内建的client-server功能，但开发者可以像Journey示例那样，基于Voyager网络库进行开发。
 
 ## 性能
 * 暂无
