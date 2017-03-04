@@ -1,3 +1,3 @@
-# Skywalker -- 用于构建分布式系统的Paxos库
+# Skywalker -- 用于构建分布式系统的C++ Paxos库
 ## 简介
-Skywalker是一个基于Leslie Lamport的Paxos Make Simple实现的状态机模型，主要用于构建分布式系统的确定状态机，从而实现一个具有高度容错能力的分布式系统。它使得单机服务能够很容易的扩展为分布式服务。
+Skywalker是一个基于Leslie Lamport的Paxos Make Simple实现的Paxos状态机，它的目标是使用Paxos算法，使得单机服务可以很容易地扩展为多机服务，从而实现一个具有强一致和高度容错能力的分布式系统。
