@@ -1,1 +1,1 @@
-****# Skywalker -- 用于分布式系统的C++ Paxos库
+# Skywalker -- 用于分布式系统的C++ Paxos库
