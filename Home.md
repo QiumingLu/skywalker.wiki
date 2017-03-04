@@ -3,7 +3,9 @@
 ## 简介
 Skywalker是一个使用C++编写，基于[Leslie Lamport](https://en.wikipedia.org/wiki/Leslie_Lamport)t的[Paxos Made Simple](http://lamport.azurewebsites.net/pubs/paxos-simple.pdf)实现的Paxos有限状态机，它的目标是使得单机服务可以很容易地扩展到多机服务，从而实现一个具有强一致性和高度容错能力的分布式系统。
 <br/>
-<br/>Skywalker主要包括以下几个部分：
+<br/>Authors: Mirants Lu (mirantslu@gmail.com)
+<br/>
+<br/>**Skywalker主要包括以下几个部分：**
 <br/>
 <br/>1. **include/skywalker**：对外开放的接口文件；
 <br/>2. **util**：基础库模块，包括互斥量、条件变量、线程、字符串处理、时间处理等基础工具；
