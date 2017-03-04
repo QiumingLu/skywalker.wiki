@@ -2,7 +2,22 @@
 # Skywalker -- 用于构建分布式系统的Paxos库
 ## 简介
 Skywalker是一个使用C++编写，基于[Leslie Lamport](https://en.wikipedia.org/wiki/Leslie_Lamport)t的[Paxos Made Simple](http://lamport.azurewebsites.net/pubs/paxos-simple.pdf)实现的Paxos有限状态机，它的目标是使得单机服务可以很容易地扩展到多机服务，从而实现一个具有强一致性和高度容错能力的分布式系统。
+<br/>
+<br/>Skywalker主要包括以下几个部分：
+<br/>
+<br/>1. include/skywalker：对外开放的接口文件；
+<br/>2. util：基础库模块，包括互斥量、条件变量、线程、字符串处理、时间处理等基础工具；
+<br/>3. network：网络传输模块，处理Skywalker的网络传输，在Voyager网络库的基础上搭建；
+<br/>4. storage：日志存储模块，处理Skywalker的日志存储，在LevelDB数据库的基础上搭建；
+<br/>5. paxos：Paxos协议实现模块，根据Leslie Lamport的Paxos Made Simple一文来实现的Paxos协议；
+<br/>6. machine：状态机模块，完成Skywalker的内部状态机的状态转移功能；
+<br/>7. proto: Proto消息定义模块，定义Skywalker的消息协议，在Protobuf序列化库的基础上搭建；
+<br/>8. examples：Skywalker的使用示例，目前在Skywalker的基础上实现了一个分布式KV数据库；
+<br/>9. third_party: 第三方库，目前使用的第三方库有：LevelDB，Protobuf，Voyager；
+<br/>10. cmake：CMake编译文件。
 
+
+## 特性
 ## 局限
 ## 性能
 ## 兼容性
