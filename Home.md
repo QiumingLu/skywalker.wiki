@@ -1,1 +1,1 @@
-Welcome to the skywalker wiki!
+# 中文WIKI
