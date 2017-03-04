@@ -36,4 +36,6 @@ Skywalker支持Linux，macOS 等类Unix平台，不支持Windows平台，以下�
 ## 使用示例
 
 1. 简单的测试Skywalker的Propose功能，可以参考https://github.com/QiumingLu/skywalker/blob/master/paxos/test/paxos_test.cc。
+> 
 2. 如果要在Skywalker的基础上搭建分布式服务，可以参考https://github.com/QiumingLu/skywalker/tree/master/examples/journey。
+> 这是基于LevelDB，Protobuf，Voyager和Skywalker的基础上提供的一个分布式KV数据库。
