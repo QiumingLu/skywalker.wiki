@@ -31,6 +31,10 @@ Skywalker是一个使用C++编写，基于[Leslie Lamport](https://en.wikipedia.
 * 接口简单方便使用，基本的操作为Propose。
 
 ## 局限
+* 目前还没有实现Checkpoint功能，对于状态落后较大的节点，学习成本较高。
+* 没有做特别的过载保护，可以会导致节点在高压的情况下不能自适应地运转。
+* 没有实现实时监控功能，需要开发者自行开发。
+
 ## 性能
 ## 兼容性
 Skywalker支持Linux，macOS 等类Unix平台，不支持Windows平台，以下是一些曾测试的平台/编译器组合：
