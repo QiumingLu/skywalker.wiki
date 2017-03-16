@@ -3,9 +3,7 @@
 ## 简介
 Skywalker是一个基于[Leslie Lamport](https://en.wikipedia.org/wiki/Leslie_Lamport)的[Paxos Made Simple](http://lamport.azurewebsites.net/pubs/paxos-simple.pdf)实现的C++ Paxos库，它的目标是使得单机服务能够很容易地扩展为分布式服务，并且具有强一致性和高度的容错能力。
 <br/>
-<br/>[![Build Status](https://travis-ci.org/QiumingLu/skywalker.svg?branch=master)](https://travis-ci.org/QiumingLu/skywalker) <a href="https://scan.coverity.com/projects/qiuminglu-skywalker">
-  <img alt="Coverity Scan Build Status"
-       src="https://scan.coverity.com/projects/11979/badge.svg"/>
+<br/>[![Build Status](https://travis-ci.org/QiumingLu/skywalker.svg?branch=master)](https://travis-ci.org/QiumingLu/skywalker)
 </a>
 <br/>
 <br/>Author: Mirants Lu (mirantslu@gmail.com)
