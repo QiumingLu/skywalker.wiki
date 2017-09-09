@@ -4,7 +4,6 @@
 Skywalker是一个基于[Leslie Lamport](https://en.wikipedia.org/wiki/Leslie_Lamport)的[Paxos Made Simple](http://lamport.azurewebsites.net/pubs/paxos-simple.pdf)实现的C++ Paxos库，它的目标是使得单机服务能够很容易地扩展为分布式服务，并且具有强一致性和高度的容错能力。
 <br/>
 <br/>[![Build Status](https://travis-ci.org/QiumingLu/skywalker.svg?branch=master)](https://travis-ci.org/QiumingLu/skywalker)
-</a>
 <br/>
 <br/>Author: Mirants Lu (mirantslu@gmail.com)
 <br/>
@@ -39,7 +38,6 @@ Skywalker是一个基于[Leslie Lamport](https://en.wikipedia.org/wiki/Leslie_La
 ## 局限
 * 没有做特别的过载保护，可能会导致节点在高压的情况下不能自适应地运转。
 * 没有实现实时监控功能，需要开发者自行开发。
-* 没有像Chubby、Zookeeper那样实现内建的client-server功能，但开发者可以像Journey示例那样，基于Voyager网络库进行开发。
 
 ## 性能
 
@@ -73,7 +71,5 @@ Skywalker支持Linux，macOS 等类Unix平台，不支持Windows平台，以下�
 
 ## 使用示例
 
-<br />1、简单地使用Skywalker的基本功能，可以参考https://github.com/QiumingLu/skywalker/tree/master/examples/echo 。
-<br />2、在Skywalker的基础上搭建分布式服务，可以参考https://github.com/QiumingLu/skywalker/tree/master/examples/journey 。
-<br />**Journey是一个在LevelDB，Protobuf，Voyager和Skywalker的基础上构建的分布式KV数据库。**
-<br /><br />**注意上面的例子并没有完整地处理各种异常情况**
+<br />1、简单地使用Skywalker的基本功能，可以参考https://github.com/QiumingLu/skywalker/tree/master/examples/journey 。
+<br />2、在Skywalker的基础上搭建分布式服务，可以参考https://github.com/QiumingLu/saber 。
